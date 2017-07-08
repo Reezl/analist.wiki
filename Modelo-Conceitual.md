@@ -6,4 +6,4 @@ Os comentários com maiores índices de aprovação serão elevados, tendo prior
 
 
 
-![Modelo Conceitual](http://oi65.tinypic.com/b5mkye.jpg)
+![Modelo Conceitual](http://i66.tinypic.com/2cf5qfq.jpg)
